@@ -478,8 +478,8 @@ dependencies = [
 
 [[package]]
 name = "rosie-app"
-version = "0.2.10"
-source = "git+https://github.com/tahuffman1s/rosie?rev=f7861f5#f7861f5588936d7fc031414c35a4ea20dfb7feea"
+version = "0.3.0"
+source = "git+https://github.com/tahuffman1s/rosie-sdk?rev=abc613b42f15#abc613b42f15ee5c07c373ee278fb4417dfc689b"
 dependencies = [
  "rosie-platform",
  "rosie-ui",
@@ -490,7 +490,7 @@ dependencies = [
 
 [[package]]
 name = "rosie-inkcadet"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "cc",
  "rosie-app",
@@ -501,8 +501,8 @@ dependencies = [
 
 [[package]]
 name = "rosie-platform"
-version = "0.2.10"
-source = "git+https://github.com/tahuffman1s/rosie?rev=f7861f5#f7861f5588936d7fc031414c35a4ea20dfb7feea"
+version = "0.3.0"
+source = "git+https://github.com/tahuffman1s/rosie-sdk?rev=abc613b42f15#abc613b42f15ee5c07c373ee278fb4417dfc689b"
 dependencies = [
  "libc",
  "png 0.17.16",
@@ -510,8 +510,8 @@ dependencies = [
 
 [[package]]
 name = "rosie-ui"
-version = "0.2.10"
-source = "git+https://github.com/tahuffman1s/rosie?rev=f7861f5#f7861f5588936d7fc031414c35a4ea20dfb7feea"
+version = "0.3.0"
+source = "git+https://github.com/tahuffman1s/rosie-sdk?rev=abc613b42f15#abc613b42f15ee5c07c373ee278fb4417dfc689b"
 dependencies = [
  "cosmic-text",
  "resvg",
@@ -819,7 +819,8 @@ source = "git+https://github.com/tahuffman1s/tusche?rev=2d0c7e7#2d0c7e71e119e0bb
 
 [[package]]
 name = "tusche-rosie"
-version = "0.1.0"
+version = "0.3.0"
+source = "git+https://github.com/tahuffman1s/rosie-sdk?rev=abc613b42f15#abc613b42f15ee5c07c373ee278fb4417dfc689b"
 dependencies = [
  "rosie-app",
  "tusche",
