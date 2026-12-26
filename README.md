@@ -66,3 +66,10 @@ PC: every dot of the panel would have to turn, twice.
 
 The app is AGPL-3.0-or-later; the engine is MIT, copyright 2020-2021 Andrey Muzychenko
 (`cadet/LICENSE`). The game and its data belong to their owners.
+
+## Releases
+
+A push to `main` with a new version in `app.toml` (and the same in `Cargo.toml`) is tested, built and
+released here as `v<version>` by the workflow all of Rosie's apps share
+([rosie-apps](https://github.com/tahuffman1s/rosie-apps), `app.yml`). Rosie's store, whose signed
+index rosie-apps keeps, takes the latest release from here.
