@@ -838,6 +838,14 @@ fn look(
 fn flush(g: &mut Game, cx: &mut Ctx, quick: Waveform) {
     let now = g.clock.now();
     let Some(p) = &mut g.play else { return };
+    // A top-up where the display has one now (eros's driver, with its `top_up`
+    // setting on): what stands is driven the rest of the way to black or white
+    // while the picture moves, with the display's own times.
+    let opts = p.show.options();
+    let top_up = tusche_rosie::top_up(cx);
+    if opts.top_up != top_up {
+        p.show.set_options(Options { top_up, ..opts });
+    }
     let dots = &mut p.dots;
     let mut panel = tusche_rosie::Display::new(cx, quick);
     let at = (TABLE.x as usize, TABLE.y as usize);
