@@ -1,6 +1,6 @@
 id          = "eros.inkcadet"
 name        = "Inkcadet"
-version     = "0.1.2"
+version     = "0.1.3"
 exec        = "bin/inkcadet"
 icon        = "icon.svg"
 min_rosie   = "0.1.0"
