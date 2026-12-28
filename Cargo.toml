@@ -1,6 +1,6 @@
 [package]
 name = "rosie-inkcadet"
-version = "0.1.5"
+version = "0.1.6"
 edition = "2021"
 # The app's own code is AGPL-3.0-or-later; the engine in cadet/ is MIT (SpaceCadetPinball,
 # copyright 2020-2021 Andrey Muzychenko; see cadet/LICENSE).
@@ -18,9 +18,9 @@ name = "inkcadet"
 path = "src/main.rs"
 
 [dependencies]
-rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "c18d6b656720" }
+rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "ef282de03305" }
 tusche = { git = "https://github.com/tahuffman1s/tusche", rev = "7ba0bb3" }
-tusche-rosie = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "c18d6b656720" }
+tusche-rosie = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "ef282de03305" }
 
 [build-dependencies]
 cc = "1"
